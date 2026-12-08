@@ -17,10 +17,10 @@
 把下面这段发给豆包或 WorkBuddy：
 
 ```text
-请根据 https://skillhub.cn/install/skillhub.md，安装 @suanlibaike/skill。
+请根据 https://skillhub.cn/install/skillhub.md，安装 @user_f39e4e3d/suanlibaike。
 ```
 
-SkillHub 地址：https://skillhub.cn/skills/suanlibaike/skill
+SkillHub 地址：https://skillhub.cn/skills/user_f39e4e3d/suanlibaike
 
 ## 访问 Key
 
