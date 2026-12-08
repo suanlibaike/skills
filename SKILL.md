@@ -22,6 +22,8 @@ metadata:
 
 查已发布加速卡、做选型、根据招标文件生成投标稿。先确认用户要哪一件事，再运行对应脚本，按返回的 JSON 回答。
 
+源码仓库：https://github.com/suanlibaike/skills
+
 ## 何时使用
 
 | 用户意图 | 做法 |

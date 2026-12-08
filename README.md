@@ -22,11 +22,13 @@
 
 SkillHub 地址：https://skillhub.cn/skills/user_f39e4e3d/suanlibaike
 
+源码仓库：https://github.com/suanlibaike/skills
+
 ## 访问 Key
 
 安装后配置环境变量 `SLBK_API_KEY`。这是算力百科的访问 Key，以 `slbk_` 开头，不是对话模型的 Key。
 
-登录 [算力百科 Skills 页](https://www.suanlibaike.com/skills) 创建。明文只显示一次，每账号最多 5 把。可选变量 `SLBK_API_BASE`，默认 `https://www.suanlibaike.com/api/v1`。
+登录 [我的 · 访问 Key](https://www.suanlibaike.com/account?tab=keys) 创建。明文只显示一次，每账号最多 2 把。可选变量 `SLBK_API_BASE`，默认 `https://www.suanlibaike.com/api/v1`。
 
 ## 目录
 
