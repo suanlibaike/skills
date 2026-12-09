@@ -42,6 +42,7 @@ metadata:
   display_name: 算力百科
   display_description: "查卡、选型、招投标。数字和公司资质只引用算力百科返回的结果。"
   icon: ./assets/icon.png
+  privacyPolicyUrl: https://www.suanlibaike.com/privacy
 ---
 """
 
