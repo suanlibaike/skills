@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""从同一份技能正文打出 WorkBuddy 和豆包两个发布包。"""
+"""从同一份技能正文打出 WorkBuddy / 豆包「技能」ZIP（脚本 + SLBK_API_KEY）。
+
+OAuth MCP 的 WorkBuddy 连接器与豆包插件见 packaging/build_mcp.py。
+"""
 
 from __future__ import annotations
 

@@ -36,7 +36,21 @@ SkillHub 地址：https://skillhub.cn/skills/user_f39e4e3d/suanlibaike
 SKILL.md          技能说明：何时调用、如何回答
 references/       查卡、选型、招投标和访问 Key 的参数
 scripts/          三个脚本，只请求网站接口
+packaging/        打包脚本
 ```
+
+## 打包
+
+保留两套产物，互不替代：
+
+| 命令 | 产物 | 用途 |
+| --- | --- | --- |
+| `python3 packaging/build.py` | `suanlibaike-workbuddy.zip`、`suanlibaike-doubao.zip` | 现有技能包：脚本 + 环境变量 `SLBK_API_KEY` |
+| `python3 packaging/build_mcp.py` | `suanlibaike-workbuddy-connector.zip`、`suanlibaike-doubao-plugin.zip` | OAuth MCP：WorkBuddy 连接器 / 豆包插件，浏览器授权，不填 Key |
+
+MCP 地址：`https://www.suanlibaike.com/api/v1/mcp`。连接器 `auth_mode` 为 `server-side` / `mcp_oauth`。
+
+豆包插件注意：`mcp.json` 的 `type` 为 `streamable-http`；`plugin.json` 用 `displayName` / `displayDescription`（多语言）并为每个 MCP 服务填展示字段；Skill `name` 为 `suanlibaike-mcp`（与 Key 版 `suanlibaike` 区分）。
 
 ## 示例
 
