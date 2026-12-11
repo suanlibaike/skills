@@ -70,8 +70,6 @@ assets/icon.png          512×512 图标
 packaging/
   build.py               打技能 ZIP
   build_mcp.py           打 WorkBuddy 连接器 + 豆包插件 ZIP
-  mcp_skill_body.md      MCP 版 Skill 正文
-  doubao-evaluation-report.md   自主评测报告（技能 + 插件）
 docs/V1_OAUTH_MCP_DCR.md 网站 OAuth + MCP 实现规格（供对照）
 dist/                    构建产物
 ```
